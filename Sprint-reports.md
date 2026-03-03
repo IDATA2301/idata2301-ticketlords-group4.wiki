@@ -3,16 +3,18 @@
 
 
 
-# Week 10 (Backend)
+# Week 10 (Backend + frontend)
 ## Overview:
-The focus of this sprint revolved around initial setup of the backend using spring initializer, and connecting it to the database.
-The team created the initial structure of the project, and ....
+The focus of this spring revolved around setting up the basics of the backend, and connecting the backend to the database. Updating the database for more accurate and useful tables are also in the cards. For the frontend, the main page wireframe should be revised, to better fit the newly selected colour scheme.
 
-## What went well:
+What went well:
+- Basic setup of backend.
+- Updated some DB tables.
+- Wireframe revised.
+- Created some entity classes for DB.
+
+Next steps:
 ...
-
-##Next steps:
-
 
 
 
