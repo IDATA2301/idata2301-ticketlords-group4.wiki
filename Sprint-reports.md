@@ -1,3 +1,6 @@
+# # Disclaimer:
+# # This sprint report represent both the backend (IDATA2306) and frontend (IDATA2301) sprints in one document.
+
 # Week 10
 
 # Week 8 (2 week sprint)
