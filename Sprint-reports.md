@@ -1,9 +1,18 @@
 # Disclaimer:
 **This sprint report represent both the backend (IDATA2306) and frontend (IDATA2301) sprints in one document.**
 
-# Week 10
+# Week 10 (Backend)
+## Overview:
+The focus of this sprint revolved around initial setup of the backend using spring initializer, and connecting it to the database.
+The team created the initial structure of the project, and ....
 
-# Week 8 (2 week sprint)
+## What went well:
+...
+
+##Next steps:
+
+
+# Week 8 (2 week sprint) (Backend)
 ## Overview:
 The focus of this sprint revolved around database setup and creating database schema.
 The team created a PostgreSQL database, and schema for it. We also set up ssh tunneling with DBeaver to get access to the server.
@@ -18,7 +27,7 @@ As for what the next sprint should revolve around, the team will focus on design
 # Week 7 :
 Other school activities took precedence.
 
-# Week 6 ( < 1 week sprint) 
+# Week 6 ( < 1 week sprint) (Frontend)
 ## Overview:
 The focus of this sprint revolved around wireframe of the main website page. 
 The team created a simple wireframe, but was kept short due to workload from other school courses.
