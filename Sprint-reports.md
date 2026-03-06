@@ -7,14 +7,14 @@
 ## Overview:
 The focus of this sprint revolved around setting up the basics of the backend, and connecting the backend to the database. Updating the database for more accurate and useful tables are also in the cards. For the frontend, the main page wireframe should be revised, to better fit the newly selected colour scheme.
 
-What went well:
+# What went well:
 - Basic setup of backend.
 - Updated some DB tables.
 - Created more DB tables.
 - Wireframe revised.
 - Created some entity classes for DB in java.
 
-Next steps:
+# Next steps:
 - Keep working on the backend, DB setup.
 - Create wireframe for additional webpage layouts.
 - If plausible, consider creating the actual website layout in html + styling.
