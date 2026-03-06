@@ -13,12 +13,13 @@ The focus of this sprint revolved around setting up the basics of the backend, a
 - Created more DB tables.
 - Wireframe revised.
 - Created some entity classes for DB in java.
+- Made updates to design guidelines.
 
 ## Next steps:
 - Keep working on the backend, DB setup.
 - Create wireframe for additional webpage layouts.
 - If plausible, consider creating the actual website layout in html + styling.
-
+- Make technical decisions for the design (Design Checklist part 3) 
 
 
 # Week 8 (2 week sprint) (Backend)
