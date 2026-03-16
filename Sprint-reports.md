@@ -1,6 +1,10 @@
 # Disclaimer:
 **This sprint report represent both the backend (IDATA2306) and frontend (IDATA2301) sprints in one document.**
 
+# Week 12 (Frontend)
+## Overview:
+The focus of this sprint revolved around making our website layout fully functional (statically), aswell as working on mobile layouts.
+
 # Week 11 (Backend + frontend)
 ## Overview:
 The focus of this sprint revolved around expanding the html skeleton with css, working further on mockups for additional webpage layouts, and lastly keep working on springboot backend.
