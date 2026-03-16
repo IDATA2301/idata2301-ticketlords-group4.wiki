@@ -1,6 +1,15 @@
 # Disclaimer:
 **This sprint report represent both the backend (IDATA2306) and frontend (IDATA2301) sprints in one document.**
 
+# Week 11
+## Overview:
+The focus of this sprint revolved around expanding the html skeleton with css, working further on mockups for additional webpage layouts, and lastly keep working on springboot backend.
+
+## What went well:
+We now have multiple figma wireframe reference gui's, the html/css frontend page has stated taking shape, and as for the backend, the general layout has been nearly completed, with all (current) database entities having been created, repository interfaces for these entities have been created. Some work has been started on services and controller classes, but it's minimal.
+
+## Next steps:
+Try to finish the static webpage layout, and create a mockup sketch for responsive design, so it can work for computers and phones.
 
 
 # Week 10 (Backend + frontend)
