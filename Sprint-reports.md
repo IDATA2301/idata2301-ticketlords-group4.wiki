@@ -10,12 +10,15 @@ The team decided to work from home. With online communication. This has increase
 
 
 # Week 15:
-## Overview: No planned sprint. This week is used to get those who relaxed in the holidays up to speed on what's been done on the project.
+## Overview: 
+No planned sprint. This week is used to get those who relaxed in the holidays up to speed on what's been done on the project.
 
 ## What was done:
-### Frontend: Some structural changes of the project. Made functionality to render different pages, some work towards rendering different event pages was done.
+### Frontend:
+Some structural changes of the project. Made functionality to render different pages, some work towards rendering different event pages was done.
 
-### Backend: Worked towards finishing the controller and services classes. 
+### Backend:
+Worked towards finishing the controller and services classes. 
 
 # Week 14
 ## Overview:
