@@ -8,6 +8,8 @@ This week we hope to finalize, or almost finalize the service classes and contro
 ## What went well:
 The team decided to work from home. With online communication. This has increased productivity.
 
+Decently big sized change on database. Event_clicks to be used to limit clicks per x time. User_interest to have date time instead of a single interest field. User_interest also now has its own primary key instead of composite key.
+
 
 
 # Week 15:
