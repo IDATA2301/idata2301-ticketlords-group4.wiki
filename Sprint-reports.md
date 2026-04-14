@@ -2,7 +2,8 @@
 **This sprint report represent both the backend (IDATA2306) and frontend (IDATA2301) sprints in one document.**
 
 # Week 16:
-## Overview: This week we hope to finalize, or almost finalize the service classes and controller classes. As for the frontend, work towards getting login page, user page, and register user page, to render, not necessarily with good styling yet.
+## Overview:
+This week we hope to finalize, or almost finalize the service classes and controller classes. As for the frontend, work towards getting login page, user page, and register user page, to render, not necessarily with good styling yet.
 
 ## What went well:
 The team decided to work from home. With online communication. This has increased productivity.
