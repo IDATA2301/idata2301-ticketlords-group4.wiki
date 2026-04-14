@@ -1,6 +1,46 @@
 # Disclaimer:
 **This sprint report represent both the backend (IDATA2306) and frontend (IDATA2301) sprints in one document.**
 
+# Week 16:
+## Overview: This week we hope to finalize, or almost finalize the service classes and controller classes. As for the frontend, work towards getting login page, user page, and register user page, to render, not necessarily with good styling yet.
+
+## What went well:
+The team decided to work from home. With online communication. This has increased productivity.
+
+
+
+# Week 15:
+## Overview: No planned sprint. This week is used to get those who relaxed in the holidays up to speed on what's been done on the project.
+
+## What was done:
+### Frontend: Some structural changes of the project. Made functionality to render different pages, some work towards rendering different event pages was done.
+
+### Backend: Worked towards finishing the controller and services classes. 
+
+# Week 14
+## Overview:
+This week is easter holidays, so no there was no planned sprint.
+
+## What was done:
+### Frontend: 
+Overhauled the project structure with directories for different parts of the project for better scaleability.
+Finished up most of the main page on the frontend for desktop, and did some work for phone layout.
+
+### Backend:
+Set up the application.properties file to allow incoming connections. Tested that postman could connect to the backend, and send requests to the database. Fixed errors where database and backend entities were not correctly setup in relation to each other. Worked on controller classes, and service classes, aswell as setup some custom queries for the repository interfaces.
+
+
+#Week 13 (Frontend + backend)
+## Overview:
+This sprint built on the previous. Still work on the frontend layout.
+
+## What went well:
+Made some basic css styling look good, and made a basic container be able to slide its content.
+Set up some basic service logic for backend. Mostly learning still.
+
+## Next steps:
+Easter holidays are coming up, so we plan accordingly, if anyone works.
+
 # Week 12 (Frontend)
 ## Overview:
 The focus of this sprint revolved around making our website layout fully functional (statically), aswell as working on mobile layouts.
