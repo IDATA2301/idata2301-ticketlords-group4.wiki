@@ -7,15 +7,17 @@
 
 # Week 16:
 ## Overview:
-This week we hope to finalize, or almost finalize the service classes and controller classes. As for the frontend, work towards getting login page, user page, and register user page, to render, not necessarily with good styling yet.
+This week we hope to finalize, or almost finalize the service classes and controller classes. As for the frontend, work towards getting login page, user page, and register user page, to render, not necessarily with good styling yet. Also connect the frontend to the backend.
 
 ## What went well:
 The team decided to work from home. With online communication. This has increased productivity. For what the frontend can currently do, the backend classes and the database is finished. 
 
 Decently big sized change on database. Event_clicks to be used to limit clicks per x time. User_interest to have date time instead of a single interest field. User_interest also now has its own primary key instead of composite key.
 
+On frontend, a crude version of the login/ register user and user page has been made. And now there is a working, but simple connection to the backend which now enables the possibility to display/edit information stored in the database.
+
 ## Next steps:
-Try to connect frontend and backend. Continue with designing frontend pages and functionality. 
+Continue with designing frontend pages and functionality. 
 
 
 # Week 15:
