@@ -1,8 +1,33 @@
 # Disclaimer:
 **This sprint report represent both the backend (IDATA2306) and frontend (IDATA2301) sprints in one document.**
 
+# Week 19:
+## Overview:
+Getting login page to work and having a logged in user persist between pages and to be used across the site. 
+
+## What went well:
+Set up dedicated frontend, backend and database hosting through Netlify and Digital Ocean. Started using Claude to help with UX design, which improved styling. 
+
+## Next steps:
+
+
+# Week 18:
+## Overview:
+This week will focus on getting a unregistered user id persist on a page to be used to keep track of clicks and when registering a user, and continue work on registering a user. Work on stying and switching from hardcoded events to fetching event data from backend.
+
+## What went well:
+Things related to unregistered users should work fine now with some guardchecks to prevent error, and now registering a user works. Cors has been implemented through a global Cors file on backend. Some security features implemented. Events now load data from the database.
+
+## Next steps:
+Login page and user persistency, and more design and connections to database.
+
+
 # Week 17:
 ## Overview:
+This week we will work on getting a proper connection between frontend and backend through registering a user, and functionality and styling on events.
+
+## Next steps:
+Get register page working and more styling
 
 
 # Week 16:
