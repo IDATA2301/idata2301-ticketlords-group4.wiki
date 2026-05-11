@@ -6,10 +6,10 @@
 Getting login page to work and having a logged in user persist between pages and to be used across the site. 
 
 ## What went well:
-Set up dedicated frontend, backend and database hosting through Netlify and Digital Ocean. Started using Claude to help with UX design, which improved styling. 
+Set up dedicated frontend, backend and database hosting through Netlify and Digital Ocean. Started using Claude to help with UX design, which helped us design better in accordance with universal design/WCAG. A user is now able to log in and the id of the user is now usable elsewhere. This gives us the ability to present users with more relevant events and using/presenting a users info where needed.
 
 ## Next steps:
-
+Make userPage fully functional, admin functionality and more stying.
 
 # Week 18:
 ## Overview:
