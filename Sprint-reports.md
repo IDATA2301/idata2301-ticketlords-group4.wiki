@@ -1,6 +1,14 @@
 # Disclaimer:
 **This sprint report represent both the backend (IDATA2306) and frontend (IDATA2301) sprints in one document.**
 
+# Week 20: FINAL WEEK OF WORK
+## Overview:
+Last changes before exam hand-in.
+
+## What went well:
+Improve interactive feedback responses to the user. Now able to create and edit events. Email setup on purchase. OpenAPI documentation and Postman tests finished. New additional testing database. More security features. Lots and lots of fixing bugs. Some styling fixes. Finished README.md. Some backend fixes and changes to prepare for 1.0 version.
+
+
 # Week 19:
 ## Overview:
 Getting login page to work and having a logged in user persist between pages and to be used across the site. 
