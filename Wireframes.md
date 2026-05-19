@@ -1,1 +1,0 @@
-<img width="4138" height="3773" alt="mobil wireframe" src="https://github.com/user-attachments/assets/04f5962f-b0f4-4ce4-88b4-5686ddf8c4f7" />
